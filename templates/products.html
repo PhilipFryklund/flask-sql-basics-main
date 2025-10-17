@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Products in {{ product_line }}</title>
+</head>
+<body>
+    <h1>Products in {{ product_line }}</h1>
+    <ul>
+    {% for product in products %}
+        <li>{{ product.productName }} (Code: {{ product.productCode }})</li>
+    {% endfor %}
+    </ul>
+    <a href="{{ url_for('product_lines') }}">Back to Product Lines</a>
+</body>
+</html>
